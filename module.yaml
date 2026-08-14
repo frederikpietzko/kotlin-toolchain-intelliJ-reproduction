@@ -1,0 +1,11 @@
+product: jvm/app
+
+settings:
+  springBoot: enabled
+  jvm:
+    mainClass: org.example.MainKt
+
+
+dependencies:
+  - $kotlin.reflect
+  - $spring.boot.starter
